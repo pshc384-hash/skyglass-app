@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Skyglass 개인정보 처리방침</title>
+<style>
+:root{--bg:#f4f6fb;--ink:#1a2233;--soft:#5d6880;--line:#d3dae8;--card:#ffffff;--accent:#2f6fd0}
+@media (prefers-color-scheme:dark){:root{--bg:#060b1a;--ink:#eef1f8;--soft:#8fa6ca;--line:#1e2a44;--card:#0e1a33;--accent:#d4af37}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.75 -apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR",sans-serif;word-break:keep-all;overflow-wrap:anywhere}
+main{max-width:720px;margin:0 auto;padding:32px 20px 64px}
+header.top{max-width:720px;margin:0 auto;padding:20px 20px 0;display:flex;gap:14px;flex-wrap:wrap;align-items:baseline;font-size:15px}
+header.top .name{font-weight:700;margin-right:auto;color:var(--ink);text-decoration:none}
+a{color:var(--accent)}
+h1{font-size:28px;line-height:1.3;margin:24px 0 8px}
+h2{font-size:20px;margin:40px 0 8px;padding-top:16px;border-top:2px solid var(--line)}
+h3{font-size:17px;margin:24px 0 4px}
+ul,ol{padding-left:22px;margin:8px 0}
+li{margin:4px 0}
+.card{background:var(--card);border:2px solid var(--line);padding:16px 18px;margin:16px 0}
+.card h2{border:0;margin:0 0 6px;padding:0}
+.soft{color:var(--soft);font-size:15px}
+footer{max-width:720px;margin:0 auto;padding:0 20px 40px;color:var(--soft);font-size:14px}
+</style>
+</head>
+<body>
+<header class="top"><a class="name" href="index.html">Skyglass</a><a href="index.html">지원</a><a href="privacy-ko.html">개인정보 처리방침</a><a href="privacy-en.html">English</a></header>
+<main>
+<h1>Skyglass 개인정보 처리방침</h1>
+<p>시행일: 2026년 12월 24일</p>
+<h2>1. 한눈에 보기</h2>
+<ul><li>Skyglass 는 카메라 화면이나 별자리판 위에 별, 인공위성, 비행기를 겹쳐 보여 주는 앱입니다.
+</li><li>로그인이 없습니다. 광고, 사용 분석, 추적, 외부 회사의 프로그램(SDK)이 없습니다. 운영자 서버가 없습니다.
+</li><li>카메라 화면은 기기 안에서 바로 보여 주기만 합니다. 저장하지 않고 밖으로 보내지 않습니다.
+</li><li>둘레의 비행기를 보여 주려고, 내가 있는 곳(또는 고른 공항)의 위도·경도를 비행기 자료를 주는 공개 서비스(adsb.fi, adsb.lol)에 보냅니다. 운영자(PARK SOHYUN)는 이 정보를 받지 않습니다.
+</li></ul>
+<h2>2. 기기 밖으로 나가는 정보</h2>
+<h3>2-1. 비행기 자료 요청</h3>
+<ul><li>보내는 것: 위도·경도(소수 넷째 자리까지, 약 11m 단위)와 찾을 반경(150해리). 인터넷 요청이므로 기기의 IP 주소와 앱 이름("Skyglass/0.1")도 받는 쪽에 보입니다.
+</li><li>받는 곳: adsb.fi (<a href="https://adsb.fi">https://adsb.fi</a>) 를 먼저 쓰고, 그곳이 응답하지 않을 때 adsb.lol (<a href="https://adsb.lol">https://adsb.lol</a>) 을 씁니다.
+</li><li>언제: 앱 화면이 보이는 동안 약 10초에 한 번. adsb.lol 에는 하루 480번까지만 보냅니다. 앱이 화면에 없으면 보내지 않습니다.
+</li><li>이름, 계정, 광고 식별자, 기기 식별자는 보내지 않습니다.
+</li><li>두 서비스는 운영자와 관계없는 곳이며, 받은 요청을 각자의 방침대로 다룹니다. adsb.lol 은 임시 기록을 30일 안쪽으로 보관한다고 밝히고 있습니다(<a href="https://www.adsb.lol/docs/privacy-license">https://www.adsb.lol/docs/privacy-license</a>). adsb.fi 가 요청 기록을 얼마나 보관하는지는 운영자가 확인하지 못했습니다.
+</li></ul>
+<h3>2-2. 인공위성 궤도 자료 받기</h3>
+<ul><li>CelesTrak (<a href="https://celestrak.org">https://celestrak.org</a>) 에서 위성 궤도 자료를 약 12시간에 한 번 받습니다.
+</li><li>이 요청에는 위치가 들어가지 않습니다. 인터넷 요청이므로 IP 주소와 앱 이름은 받는 쪽에 보입니다.
+</li></ul>
+<h3>2-3. 그 밖에는 없습니다</h3>
+<ul><li>별, 별자리, 성단·성운, 항로, 공항 자료는 앱 안에 들어 있어서 인터넷을 쓰지 않습니다.
+</li><li>출처 화면의 링크를 누르면 그 웹사이트가 브라우저에서 열립니다.
+</li></ul>
+<h2>3. 기기 안에만 있는 정보</h2>
+<ul><li>설정 값: 언어, 별자리 그림·격자·성단·위성 표시 켬/끔
+</li><li>받아 둔 위성 궤도 자료와 받은 시각
+</li><li>adsb.lol 에 보낸 요청 수를 세는 값(하루 한도를 지키기 위한 것)
+</li><li>위치와 기기 방향(움직임 센서)은 하늘을 계산하는 데 바로 쓰고 저장하지 않습니다.
+</li></ul>
+<h2>4. 정보를 쓰는 목적</h2>
+<ul><li>지금 있는 곳의 하늘과 둘레의 비행기·위성을 보여 주기 위해서만 씁니다. 광고나 추적에 쓰지 않고, 팔지 않습니다.
+</li></ul>
+<h2>5. 보관 기간과 지우는 방법</h2>
+<ul><li>운영자가 받거나 보관하는 정보가 없습니다.
+</li><li>기기 안의 설정과 받아 둔 자료는 앱을 삭제하면 함께 지워집니다.
+</li><li>adsb.fi, adsb.lol, CelesTrak 에 남은 요청 기록은 운영자가 지울 수 없습니다. 각 서비스에 문의해 주세요.
+</li></ul>
+<h2>6. 권한</h2>
+<ul><li>카메라: 하늘에 별과 비행기를 겹쳐 보여 줄 때 씁니다. 꺼도 별자리 화면으로 쓸 수 있습니다.
+</li><li>위치(앱을 쓰는 동안만): 지금 있는 곳의 하늘을 계산하고 둘레의 비행기를 찾을 때 씁니다. 허락하지 않으면 기본 위치나 고른 공항을 기준으로 보여 줍니다. 이때는 그 공항의 좌표가 비행기 자료 요청에 들어갑니다.
+</li><li>움직임 센서: 기기가 향한 방향을 알 때 씁니다.
+</li><li>마이크, 사진 보관함, 연락처, 알림, 추적 권한은 요청하지 않습니다.
+</li></ul>
+<h2>7. 위치를 보내고 싶지 않을 때</h2>
+<ul><li>기기의 설정 앱에서 Skyglass 의 위치 권한을 끄면 내 위치는 쓰이지 않습니다.
+</li><li>인터넷을 끄면 어떤 요청도 나가지 않습니다. 이때 별과 별자리는 그대로 보이고 비행기는 보이지 않습니다.
+</li></ul>
+<h2>8. 어린이</h2>
+<ul><li>이 앱은 어린이를 대상으로 만든 앱이 아닙니다. 운영자는 어린이를 포함해 누구의 개인정보도 받지 않습니다.
+</li></ul>
+<h2>9. 내 권리와 문의</h2>
+<ul><li>누구나 자기 개인정보를 보여 달라, 고쳐 달라, 지워 달라, 처리를 멈춰 달라고 요구할 수 있습니다. 운영자는 개인정보를 갖고 있지 않지만, 궁금한 점이나 요청은 아래로 보내 주세요.
+</li><li>개인정보 보호책임자: PARK SOHYUN
+</li><li>연락처: <a href="mailto:vrydry@gmail.com">vrydry@gmail.com</a>
+</li></ul>
+<h2>10. 방침이 바뀔 때</h2>
+<p>방침을 바꾸면 이 글의 시행일을 고치고 공개 웹 주소에 새 글을 올립니다. 자료가 기기 밖으로 나가는 방식이 바뀔 때는 그 전에 이 방침을 먼저 고칩니다.</p>
+</main>
+<footer>Skyglass · <a href="mailto:vrydry@gmail.com">vrydry@gmail.com</a></footer>
+</body>
+</html>
