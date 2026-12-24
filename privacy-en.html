@@ -41,6 +41,7 @@ footer{max-width:720px;margin:0 auto;padding:0 20px 40px;color:var(--soft);font-
 </li><li>Who receives it: adsb.fi (<a href="https://adsb.fi">https://adsb.fi</a>) first, and adsb.lol (<a href="https://adsb.lol">https://adsb.lol</a>) when adsb.fi does not answer.
 </li><li>When: about once every 10 seconds while the app is on screen. At most 480 requests a day go to adsb.lol. Nothing is sent while the app is not on screen.
 </li><li>No name, account, advertising identifier or device identifier is sent.
+</li><li>The servers of both services are outside Korea. adsb.lol states that it is hosted in Germany behind Cloudflare. The operator has not been able to confirm where adsb.fi's servers are.
 </li><li>Both services are independent of the operator and handle requests under their own policies. adsb.lol states that it keeps temporary logs for under 30 days (<a href="https://www.adsb.lol/docs/privacy-license">https://www.adsb.lol/docs/privacy-license</a>). The operator has not been able to confirm how long adsb.fi keeps request logs.
 </li></ul>
 <h3>2-2. Satellite orbit data</h3>
@@ -61,7 +62,8 @@ footer{max-width:720px;margin:0 auto;padding:0 20px 40px;color:var(--soft);font-
 <ul><li>Only to show the sky where you are and the aircraft and satellites around you. It is not used for ads or tracking and is not sold.
 </li></ul>
 <h2>5. Retention and deletion</h2>
-<ul><li>The operator receives and keeps no information.
+<ul><li>The operator receives and keeps no information, so there is nothing for the operator to destroy.
+</li><li>Location and device orientation exist only in memory while the screen is drawn and are gone when the app closes.
 </li><li>Settings and downloaded data on your device are removed when you delete the app.
 </li><li>The operator cannot delete request logs kept by adsb.fi, adsb.lol or CelesTrak. Please contact those services.
 </li></ul>
@@ -79,11 +81,16 @@ footer{max-width:720px;margin:0 auto;padding:0 20px 40px;color:var(--soft);font-
 <ul><li>This app is not directed at children. The operator receives no personal information from anyone, including children.
 </li></ul>
 <h2>9. Your rights and contact</h2>
-<ul><li>You may ask to see, correct or delete your personal information, or to stop its processing. The operator holds no personal information, but questions and requests are welcome at the address below.
+<ul><li>You, or your legal representative, may ask to see, correct or delete your personal information, or to stop its processing. The operator holds no personal information, but questions and requests are welcome at the address below.
 </li><li>Privacy contact: PARK SOHYUN
 </li><li>Contact: <a href="mailto:vrydry@gmail.com">vrydry@gmail.com</a>
 </li></ul>
-<h2>10. Changes</h2>
+<h2>10. Security measures</h2>
+<ul><li>Every request the app sends uses an encrypted connection (HTTPS).
+</li><li>The operator runs no server and the app contains no third-party SDKs.
+</li><li>Location is not saved on the device. Settings on the device rely on the standard protection of iOS and macOS.
+</li></ul>
+<h2>11. Changes</h2>
 <p>When this policy changes, the effective date is updated and the new text is posted at the public web address. If the way data leaves the device changes, this policy is updated first.</p>
 </main>
 <footer>Skyglass · <a href="mailto:vrydry@gmail.com">vrydry@gmail.com</a></footer>
